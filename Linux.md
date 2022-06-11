@@ -18,4 +18,4 @@
 
 # [6-7](https://github.com/patrick901218/abcabc/wiki/6-7)
 
-# [好用的網站推薦(https://github.com/patrick901218/abcabc/wiki/Linux-net)
+# [好用的網站推薦](https://github.com/patrick901218/abcabc/wiki/Linux-net)
