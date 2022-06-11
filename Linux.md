@@ -18,4 +18,3 @@
 
 # [6-7](https://github.com/patrick901218/abcabc/wiki/6-7)
 
-# [5/31](https://github.com/patrick901218/abcabc/wiki/5-31)
