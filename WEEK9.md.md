@@ -218,7 +218,7 @@ docker-compose -f docker-compose-network.yml -f docker-compose-redis.yml -f dock
 
     ```
     Hostname : centos7-2
-    IP(HOST) : 192.168.198.133   # 需要被管理的虛擬機IP而非jumpserver所在的虛擬機IP
+    IP(HOST) : 192.168.114.129   # 需要被管理的虛擬機IP而非jumpserver所在的虛擬機IP
     Platform : Linux             # 可管理不同作業系統，例如Windows、路由器、交換機等等 
     Protocols : ssh 22埠         # 進行遠端登入的埠號
     Node : Default               # 一般節點
