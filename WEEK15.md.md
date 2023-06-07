@@ -191,6 +191,8 @@ vim 192.168.114.130/etc/httpd/conf/httpd.conf
 ansible server1 -m copy -a "src=/root/192.168.114.130/etc/httpd/conf/httpd.conf dest=/etc/httpd/conf/httpd.conf"
 ```
 
+![image](https://github.com/patrick901218/Notes/assets/79677951/239aa8f6-7cc0-4a55-82bf-7417b9a3f56d)
+
 4. 遠端重啟 server1 的 httpd
 
 ```
@@ -202,3 +204,5 @@ ansible server1 -m service -a "name=httpd state=restarted"
 ```
 curl 192.168.114.130:8080
 ```
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/5fdbd3f2-5603-4856-984f-29117c338348)
