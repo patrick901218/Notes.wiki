@@ -34,3 +34,13 @@
 ![image](https://github.com/patrick901218/Notes/assets/79677951/21776878-3ff2-4884-926f-11c8b0b958e9)
 
 IP會相同。
+
+若是要新增規則，只需要去edit inbound rules裡，新增你想要的規則就好。
+
+例如：我現在想要在自己的機器(windows)裡面ping EC2，那麼我們需要EC2對我們開放ICMP，隨後就可以在cmd裡ping 規則對我們開放ICMP的那台EC2了！
+
+### 結束
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/8bff7431-7a94-4520-be70-bf9c716762e7)
+
+點選你的虛擬機(確認打勾的狀態)，隨後點選terminate instance，就可以將它關閉了(可能需要一兩分鐘關閉)
