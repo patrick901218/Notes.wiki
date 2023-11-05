@@ -24,4 +24,13 @@
 
 在AWS裡，`0.0.0.0/0`代表可以來自任何地方。
 
+
+### 查看ip測試環境
+
 若要查看ip可以打開couldShell，輸入ipconfig(若是找不到指令，可以打`sudo yum install net-tools`)
+
+亦可以直接選擇instance，選擇connect。
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/21776878-3ff2-4884-926f-11c8b0b958e9)
+
+IP會相同。
