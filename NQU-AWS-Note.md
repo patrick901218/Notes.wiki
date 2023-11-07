@@ -2,4 +2,4 @@
 
 ## [WEEK2(VPC、subnet、routes、Web Server)](https://github.com/patrick901218/Notes/wiki/20230926(VPC%E3%80%81subnet%E3%80%81routes%E3%80%81Web-Server))
 
-## [WEEK3](https://github.com/patrick901218/Notes/wiki/WEEK3)
+## [WEEK3](https://github.com/patrick901218/Notes/wiki/20231003)
