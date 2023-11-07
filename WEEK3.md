@@ -145,3 +145,34 @@
 
 ![image](https://github.com/patrick901218/Notes/assets/79677951/41dfb693-e9dc-4ac3-a7df-5ee76f22474b)
 
+若是能登入，則成功。
+
+## create db user
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/161a151a-f4a5-45da-8366-c1e60b7ea975)
+
+首先先登入mysql，隨後創建使用者帳號。帳號為user，密碼為user。
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/b666c570-9eb5-417e-894f-c3c3ea19ac3e)
+
+創建指令為 `CREATE USER user@'%' IDENTIFIED BY 'user';` ， 其中@前方的user為帳號，BY'user'為密碼，'%'則代表anywhere。
+
+在之後要給予他權限，權限指令為`GRANT ALL PRIVILEGES ON * . * TO 'user'@'%;''，此處指令為授予user所有的權限(更改，修改，登入等等)。
+
+隨後更新權限，更新指令為`FLUSH PRIVILEGES;`。
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/227e9d0d-2f9e-47ed-ab09-6216729316ff)
+
+這樣，我們就創建了一個使用者。
+
+## 測試db user
+
+我們先前創建了一個db user，隨後我們要測試，這時，我們就要去另一台EC2(`www-testvpc-public`)上，下載maria db客戶端，指令為`sudo yum install mariadb105`。
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/426813d1-bbf9-4d24-9fd4-1b8c19046cf2)
+
+安裝完以後，我們要來測試，指令是`mysql -u user -p -h 192.168.1.160`，其中user後的-p為後面要打的密碼user，192.168.1.160則是那台資料庫的IP。
+
+![image](https://github.com/patrick901218/Notes/assets/79677951/e2ff17f3-4d19-4ea6-a93a-eca3270c7582)
+
+測試成功後會跳出如上圖一樣的提示。
