@@ -6,6 +6,6 @@
 
 ## [WEEK4(網頁伺服器、Image)](https://github.com/patrick901218/Notes/wiki/20231017)
 
-## [WEEK5(ASG、ELB)](https://github.com/patrick901218/Notes/wiki/20231024)
+## [WEEK5(ASG)](https://github.com/patrick901218/Notes/wiki/20231024)
 
 ## [WEEK6](https://github.com/patrick901218/Notes/wiki/20231031)
