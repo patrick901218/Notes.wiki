@@ -4,4 +4,4 @@
 
 ## [WEEK3(EC2、DB、NAT-GW)](https://github.com/patrick901218/Notes/wiki/20231003(EC2%E3%80%81DB%E3%80%81NAT-GW))
 
-## [WEEK4](https://github.com/patrick901218/Notes/wiki/20231017)
+## [WEEK4(網頁伺服器、Image)](https://github.com/patrick901218/Notes/wiki/20231017)
