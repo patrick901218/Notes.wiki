@@ -18,7 +18,7 @@
 
 ## [WEEK10(AWS CLI、DNS申請網域、rouge 53、CORS)](https://github.com/patrick901218/Notes/wiki/20231205)
 
-## [WEEK11](https://github.com/patrick901218/Notes/wiki/20231212)
+## [WEEK11(route 53、HTTPS、Cloudfront、Certificate Manager)](https://github.com/patrick901218/Notes/wiki/20231212)
 
 ## [WEEK12](https://github.com/patrick901218/Notes/wiki/20231219)
 
