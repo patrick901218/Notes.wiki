@@ -11,3 +11,17 @@
 ## [WEEK6(流量分配)](https://github.com/patrick901218/Notes/wiki/20231031)
 
 ## [WEEK7(RDS、EBS、EIP)](https://github.com/patrick901218/Notes/wiki/20231114)
+
+## [WEEK8](https://github.com/patrick901218/Notes/wiki/20231121)
+
+## [WEEK9](https://github.com/patrick901218/Notes/wiki/20231128)
+
+## [WEEK10](https://github.com/patrick901218/Notes/wiki/20231205)
+
+## [WEEK11](https://github.com/patrick901218/Notes/wiki/20231212)
+
+## [WEEK12](https://github.com/patrick901218/Notes/wiki/20231219)
+
+## [WEEK13](https://github.com/patrick901218/Notes/wiki/20231226)
+
+## [WEEK14](https://github.com/patrick901218/Notes/wiki/20240102)
