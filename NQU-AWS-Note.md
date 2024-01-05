@@ -12,7 +12,7 @@
 
 ## [WEEK7(RDS、EBS、EIP)](https://github.com/patrick901218/Notes/wiki/20231114)
 
-## [WEEK8](https://github.com/patrick901218/Notes/wiki/20231121)
+## [WEEK8(EBS、EFS)](https://github.com/patrick901218/Notes/wiki/20231121)
 
 ## [WEEK9](https://github.com/patrick901218/Notes/wiki/20231128)
 
