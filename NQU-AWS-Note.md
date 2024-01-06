@@ -20,7 +20,7 @@
 
 ## [WEEK11(route 53、HTTPS、Cloudfront、Certificate Manager)](https://github.com/patrick901218/Notes/wiki/20231212)
 
-## [WEEK12](https://github.com/patrick901218/Notes/wiki/20231219)
+## [WEEK12(CloudFront、dynamodb)](https://github.com/patrick901218/Notes/wiki/20231219)
 
 ## [WEEK13](https://github.com/patrick901218/Notes/wiki/20231226)
 
