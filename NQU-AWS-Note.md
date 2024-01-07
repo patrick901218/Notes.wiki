@@ -24,4 +24,4 @@
 
 ## [WEEK13(Lambda、Terraform)](https://github.com/patrick901218/Notes/wiki/20231226)
 
-## [WEEK14](https://github.com/patrick901218/Notes/wiki/20240102)
+## [WEEK14(Terraform)](https://github.com/patrick901218/Notes/wiki/20240102)
