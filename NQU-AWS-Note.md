@@ -22,6 +22,6 @@
 
 ## [WEEK12(CloudFront、dynamodb)](https://github.com/patrick901218/Notes/wiki/20231219)
 
-## [WEEK13](https://github.com/patrick901218/Notes/wiki/20231226)
+## [WEEK13(Lambda、Terraform)](https://github.com/patrick901218/Notes/wiki/20231226)
 
 ## [WEEK14](https://github.com/patrick901218/Notes/wiki/20240102)
